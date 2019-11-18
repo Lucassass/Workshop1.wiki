@@ -1,0 +1,1 @@
+This project is about buildings and narrowed down, the sensors inside the buildings. We have to design and make a program that can sensor temperature and CO2 levels and then regulate vents accordingly. 
