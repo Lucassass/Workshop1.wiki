@@ -1,7 +1,7 @@
 **Gruppemedlem:**
-* Lucas Sass 
+* Lucas Sass -
   luros19@sdu.student.dk
-* Kasper Jalris
+* Kasper Jalris -
   kajal19@sdu.student.dk 
-* Christine Loren Hansen
+* Christine Loren Hansen -
   chha319@sdu.student.dk
