@@ -1,2 +1,2 @@
-<title> Welcome to the Workshop1 wiki! <title>
-/Users/lucassass/Desktop/Screenshot 2019-11-20 at 3.27.08 PM.png
+### Welcome to the Workshop1 wiki!
+![](https://github.com/Lucassass/Workshop1/blob/master/BuildingsAndSensors/src/main/java/com/mycompany/buildingsandsensors/diagram.png)
